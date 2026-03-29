@@ -156,7 +156,7 @@ body {
     .hero-img-mobile  {
         display: block !important;
         width: 100% !important;
-        height: 50vh !important;
+        height: 57vh !important;
         object-fit: cover !important;
         object-position: center top !important;
     }
@@ -185,8 +185,8 @@ body {
         box-sizing: border-box !important;
     }
     .hero-btn-sobre { top: 64% !important; }
-    .hero-btn-conv  { top: 74% !important; }
-    .hero-btn-cont  { top: 84% !important; }
+    .hero-btn-conv  { top: 76% !important; }
+    .hero-btn-cont  { top: 88% !important; }
 
     /* --- CONVICCIONES --- */
     #convicciones > div {
