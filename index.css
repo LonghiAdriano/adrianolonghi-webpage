@@ -205,9 +205,6 @@ body {
         width: 88vw !important;
         height: auto !important;
         /* Desactivar animación de entrada que genera overflow */
-        transform: none !important;
-        opacity: 1 !important;
-        transition: none !important;
     }
     .convicciones:hover {
         transform: scale(1.05) !important;

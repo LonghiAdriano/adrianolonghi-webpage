@@ -67,6 +67,9 @@
         justify-content: center !important;
         height: auto !important;
     }
+    .logo-wrapper img {
+        height: 80px !important;
+    }
     .footer .a-text {
         margin-left: 0 !important;
     }

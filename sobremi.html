@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adriano Longhi</title>
+    <link rel="stylesheet" href="./navbar.css">
+    <link rel="stylesheet" href="./sobremi.css">
+    <link rel="stylesheet" href="./footer.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://kit.fontawesome.com/d839075005.js" crossorigin="anonymous"></script>
+    <link rel="icon" type="image/png" sizes="96x96" href="./sources/favicon.ico">
+</head>
+<body>
+
+    <!-- ═══════════════ NAVBAR ═══════════════ -->
+    <header>
+        <nav>
+            <div class="bar">
+                <a href="./index.html"><img src="./sources/Logo (letras blancas).png" alt=""></a>
+                <a href="" class="a-text">Sobre mí</a>
+                <a href="./index.html#convicciones" class="a-text">Convicciones personales</a>
+                <a href="./index.html#noticias" class="a-text">Noticias</a>
+                <a href="./index.html#contacto" class="a-text" style="margin-right: 10%;">Contacto</a>
+                <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="" onclick="closeMenu()">Sobre mí</a>
+                <a href="./index.html#convicciones" onclick="closeMenu()">Convicciones personales</a>
+                <a href="./index.html#noticias" onclick="closeMenu()">Noticias</a>
+                <a href="./index.html#contacto" onclick="closeMenu()">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section id="inicio">
+        <div style="position: relative;">
+            <img class="hero-img-desktop" src="./sources/image.png" alt="" style="width: 100%; height: 100%; display: block;">
+            <img class="hero-img-mobile" src="./sources/image-mobile.png" alt="" style="width: 100%; display: none;">
+            <p class="hero-title" style="position: absolute; top: 53.17%; left: 100px; color: white; font-family: Roboto; font-weight: 600; font-size: 45px;">Al servicio de la ciudadanía</p>
+            <p class="hero-subtitle" style="position: absolute; top: 66.06%; left: 100px; color: white; font-family: Roboto; font-weight: 500; font-size: 25px;">Chile lo construimos entre todos</p>
+            <a><button class="button-principal hero-btn-sobre" style="left: 100px; width: 125px; height: 38px; cursor:default !important;">Sobre mí</button></a>
+        </div>
+    </section>
+
+    <!-- ═══════════════ HISTORIA ═══════════════ -->
+    <!-- CAMBIO: id="historia" en vez de id="convicciones" para que el CSS responsive apunte bien -->
+    <section id="historia" style="scroll-margin-top: 90px; align-items: center;">
+        <img src="./sources/bandera.png" alt="" style="display: block; margin: -44px auto -13px auto; width: 80px; z-index: 99; position: relative;">
+        <div style="background-color: rgb(255, 255, 255); height: 1400px;">
+            <p style="color: black; font-weight: 500; font-size: 35px; text-align: center;">Mi historia</p>
+            <p style="color: black; font-weight: 400; font-size: 20px; text-align: center; margin-top: -25px;">El recorrido que ha dado forma a mi compromiso con la gente</p>
+
+            <!-- Bloque 1: imagen izquierda, texto derecha -->
+            <div class="flex-row" style="display: flex; justify-content: center; gap: 40px; margin-top: 40px;">
+                <img src="./sources/image1-sobremi.jpeg" alt="" style="height: 400px; margin-left: 120px;" class="historia2">
+                <p class="historia1" style="color: black; font-weight: 300; font-size: 18px; margin-left: 40px; margin-right: 120px;">
+                    Soy Adriano Longhi Lara, y desde muy joven he sentido una vocación profunda por el servicio a las personas. Nací en la comuna de Las Condes, en una familia que me enseñó valores que hoy guían cada una de mis decisiones: la colaboración, la solidaridad, el respeto y el compromiso.
+                    <br><br>Creo en una política más cercana, que escuche y que actúe. Por eso, día a día trabajo por representar de la mejor forma posible a la sociedad chilena, entendiendo sus desafíos y buscando soluciones concretas. No ha sido un camino fácil, pero estoy convencido de que vale la pena.
+                    <br><br>Los valores que ves reflejados en mi página no son solo palabras: son principios que defiendo con convicción y que orientan mi forma de hacer las cosas, incluso en los momentos más difíciles.
+                </p>
+            </div>
+
+            <!-- Bloque 2: texto izquierda, imagen derecha -->
+            <!-- En móvil la imagen se moverá arriba gracias a order:-1 en el CSS -->
+            <div class="flex-row" style="display: flex; justify-content: center; gap: 40px; margin-top: 40px;">
+                <p class="historia" style="color: black; font-weight: 300; font-size: 18px; margin-left: 120px; margin-right: 40px;">
+                    Durante mi paso por 1° Medio tuve el honor de ser Presidente de Curso, una experiencia que reafirmó en mí el interés por representar y trabajar por los demás.
+                    <br><br>Desde entonces, he buscado mantener ese compromiso, con la convicción de que la política debe estar al servicio de las personas. Mi objetivo es seguir participando activamente en la construcción de un país que mejore la calidad de vida de todos, desde distintos espacios de responsabilidad pública.
+                    <br><br>Como muchos, tengo grandes sueños. Entre ellos, poder algún día aportar al país desde los más altos niveles de responsabilidad. Sin embargo, creo firmemente que ese camino se construye con trabajo, experiencia y cercanía real con las personas.
+                    <br><br>Por eso, entre mis metas más próximas está poder servir como Alcalde de mi querida comuna de Las Condes, así como también como Diputado —idealmente por el distrito 11—, contribuyendo desde espacios donde se pueden generar cambios concretos y medibles.
+                    Creo en una política activa, presente y comprometida, que no solo escuche, sino que también actúe.
+                </p>
+                <img src="./sources/image2-sobremi.jpeg" alt="" style="height: 400px; margin-right: 120px;" class="historia2">
+            </div>
+
+            <!-- Bloque 3: imagen izquierda, texto derecha -->
+            <div class="flex-row" style="display: flex; justify-content: center; gap: 40px; margin-top: 40px;">
+                <img src="./sources/image3-sobremi.jpeg" alt="" style="height: 350px; margin-left: 120px;" class="historia2">
+                <p class="historia1" style="color: black; font-weight: 300; font-size: 18px; margin-left: 40px; margin-right: 120px;">
+                    Desde pequeño me he caracterizado por ser una persona formal y comprometida con lo que hago, asumiendo responsabilidades incluso cuando no era lo habitual para mi edad.
+                    <br><br>Asimismo, desarrollé tempranamente un interés por los asuntos públicos. Mientras muchos de mis compañeros se enfocaban en temas cotidianos, a mí me llamaban la atención el Congreso, el Gobierno y la contingencia nacional, lo que fue marcando mi vocación.
+                    <br><br>Hay cosas que no me son indiferentes: la injusticia, la falta de empatía, la falta de transparencia y de probidad, así como las evasivas o excusas cuando una autoridad comete errores.
+                    <br><br>Creo que puedo aportar desde la responsabilidad y el servicio, poniendo mi voz al servicio de las personas, trabajando con seriedad y ejerciendo un liderazgo cercano y comprometido.
+                </p>
+            </div>
+        </div>
+        <script>
+            const elementos = document.querySelectorAll('.historia, .historia1, .historia2');
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const delay = entry.target.dataset.delay || 0;
+                        entry.target.style.transitionDelay = delay + "ms";
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+            elementos.forEach(el => observer.observe(el));
+        </script>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer>
+        <div style="width: 100%; background-color: #f5f5f5; height: 230px;">
+            <div class="footer">
+                <div class="logo-wrapper">
+                    <img src="./sources/Logo (letras negras).png" alt="" style="height: 100px;">
+                </div>
+                <div style="width: 220px;">
+                    <p style="color: black; font-weight: 500; font-size: 30px;">Contacto</p>
+                    <a href="./index.html#contacto" class="a-text" style="color: black;">Formulario de contacto</a>
+                    <a href="mailto:adriano@longhi.cl" class="a-text" style="color: black; margin-top: 15px;"><i class="fa-solid fa-envelope"></i> adriano@longhi.cl</a>
+                    <a href="https://wa.me/56956608056" target="_blank" class="a-text" style="color: black; margin-top: 15px;"><i class="fa-brands fa-whatsapp"></i> +56 9 5660 8056</a>
+                </div>
+                <div>
+                    <p style="color: black; font-weight: 500; font-size: 30px;">Redes sociales</p>
+                    <a href="https://www.instagram.com/adrianolonghil" target="_blank" class="a-text" style="color: black; margin-top: 15px;"><i class="fa-brands fa-instagram"></i> @adrianolonghil</a>
+                    <a href="https://www.x.com/adrianolonghil" target="_blank" class="a-text" style="color: black; margin-top: 15px;"><i class="fa-brands fa-x-twitter"></i> @adrianolonghil</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        hamburger.addEventListener('click', () => {
+            const isOpen = hamburger.classList.toggle('open');
+            mobileMenu.classList.toggle('open', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        function closeMenu() {
+            hamburger.classList.remove('open');
+            mobileMenu.classList.remove('open');
+            hamburger.setAttribute('aria-expanded', false);
+        }
+
+        document.addEventListener('click', (e) => {
+            if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+                closeMenu();
+            }
+        });
+    </script>
+
+</body>
+</html>
