@@ -196,12 +196,15 @@ body {
         height: auto !important;
         margin-left: 0 !important;
         margin-right: 0 !important;
-        /* Siempre aparecen PRIMERO dentro del flex-column */
         order: -1 !important;
-        /* Desactivar animación translateY que genera overflow */
-        transform: none !important;
+        /* Animación vertical (no genera overflow horizontal) */
+        transform: translateY(80px) !important;
+        opacity: 0 !important;
+        transition: opacity 1.2s ease, transform 0.6s ease !important;
+    }
+    #historia .flex-row img.visible {
+        transform: translateY(0) !important;
         opacity: 1 !important;
-        transition: none !important;
     }
 
     /* Párrafos: ancho completo, sin márgenes laterales fijos */
@@ -211,10 +214,14 @@ body {
         margin-right: 0 !important;
         font-size: 16px !important;
         order: 0 !important;
-        /* Desactivar animación que genera overflow */
-        transform: none !important;
+        /* Animación vertical (no genera overflow horizontal) */
+        transform: translateX(80px) !important;
+        opacity: 0 !important;
+        transition: opacity 1.2s ease, transform 0.6s ease !important;
+    }
+    #historia .flex-row p.visible {
+        transform: translateX(0) !important;
         opacity: 1 !important;
-        transition: none !important;
     }
 
     /* --- FOOTER --- */
