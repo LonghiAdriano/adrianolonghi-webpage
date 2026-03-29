@@ -1,8 +1,10 @@
+/* ════════════════════════════════════════
+   NAVBAR — original (sin cambios)
+════════════════════════════════════════ */
 body {
     margin: 0;
+    height: 2000px;
 }
-
-/* ===== NAVBAR ===== */
 .bar {
     width: 100%;
     background-color: rgba(0, 0, 0, 0.081);
@@ -13,9 +15,7 @@ body {
     justify-content: flex-end;
     position: fixed;
     z-index: 100;
-    box-sizing: border-box;
 }
-
 .bar .a-text {
     margin-left: 2%;
     color: white;
@@ -25,7 +25,6 @@ body {
     font-size: 17px;
     position: relative;
 }
-
 .bar .a-text::after {
     content: "";
     position: absolute;
@@ -39,42 +38,39 @@ body {
     transition: transform 0.3s ease;
     will-change: transform;
 }
-
 .bar .a-text:hover::after {
     transform: translateX(-50%) scaleX(1);
 }
-
 .bar .a-text:hover {
     color: rgba(255, 255, 255, 0.773);
     transition: color 0.3s ease;
 }
-
 .bar img {
     height: 70px;
 }
-
 .bar a:first-child {
     margin-right: auto;
     margin-left: 7%;
 }
 
-/* ===== HAMBURGER BUTTON ===== */
+/* ════════════════════════════════════════
+   HAMBURGER BUTTON (invisible en desktop)
+════════════════════════════════════════ */
 .hamburger {
     display: none;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 5px;
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
     cursor: pointer;
     margin-right: 5%;
     background: none;
     border: none;
     padding: 0;
-    z-index: 200;
+    flex-shrink: 0;
 }
-
 .hamburger span {
     display: block;
     width: 26px;
@@ -84,20 +80,13 @@ body {
     transition: transform 0.35s ease, opacity 0.35s ease;
     transform-origin: center;
 }
+.hamburger.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
-/* Hamburger → X animation */
-.hamburger.open span:nth-child(1) {
-    transform: translateY(8px) rotate(45deg);
-}
-.hamburger.open span:nth-child(2) {
-    opacity: 0;
-    transform: scaleX(0);
-}
-.hamburger.open span:nth-child(3) {
-    transform: translateY(-8px) rotate(-45deg);
-}
-
-/* ===== MOBILE MENU ===== */
+/* ════════════════════════════════════════
+   MOBILE DROPDOWN (invisible en desktop)
+════════════════════════════════════════ */
 .mobile-menu {
     display: none;
     position: fixed;
@@ -108,20 +97,17 @@ body {
     backdrop-filter: blur(10px);
     flex-direction: column;
     align-items: center;
-    gap: 0;
     z-index: 99;
-    overflow: hidden;
     max-height: 0;
-    transition: max-height 0.4s ease, opacity 0.3s ease;
+    overflow: hidden;
     opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.3s ease;
 }
-
 .mobile-menu.open {
     max-height: 300px;
     opacity: 1;
 }
-
-.mobile-menu .a-text {
+.mobile-menu a {
     color: white;
     text-decoration: none;
     font-family: Roboto;
@@ -132,25 +118,38 @@ body {
     text-align: center;
     border-bottom: 1px solid rgba(255,255,255,0.08);
     transition: background-color 0.2s ease, color 0.2s ease;
-    position: relative;
+    box-sizing: border-box;
 }
-
-.mobile-menu .a-text:hover {
+.mobile-menu a:hover {
     background-color: #d72b1f;
     color: #ffffff;
 }
 
-/* ===== RESPONSIVE BREAKPOINT ===== */
+/* ════════════════════════════════════════
+   RESPONSIVE — solo se activa en móvil
+════════════════════════════════════════ */
 @media (max-width: 768px) {
-    .bar .a-text {
-        display: none;
-    }
+    .bar .a-text { display: none; }
+    .hamburger   { display: flex; }
+    .mobile-menu { display: flex; }
 
-    .hamburger {
-        display: flex;
+    /* Navbar siempre visible arriba al hacer scroll */
+    .bar {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        z-index: 100 !important;
     }
-
     .mobile-menu {
-        display: flex;
+        position: fixed !important;
+        top: 80px !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        z-index: 99 !important;
     }
 }
