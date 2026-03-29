@@ -51,6 +51,9 @@ body {
     margin-right: auto;
     margin-left: 7%;
 }
+.bar .a-text.active::after {
+    transform: translateX(-50%) scaleX(1);
+}
 
 
 /* ════════════════════════════════════════
@@ -141,7 +144,7 @@ body {
         right: 0 !important;
         width: 100% !important;
         box-sizing: border-box !important;
-        z-index: 100 !important;
+        z-index: 200 !important;
     }
     .mobile-menu {
         position: fixed !important;
@@ -150,6 +153,6 @@ body {
         right: 0 !important;
         width: 100% !important;
         box-sizing: border-box !important;
-        z-index: 99 !important;
+        z-index: 199 !important;
     }
 }

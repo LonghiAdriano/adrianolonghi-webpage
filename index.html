@@ -14,74 +14,6 @@
     <script src="https://kit.fontawesome.com/d839075005.js" crossorigin="anonymous"></script>
     <link rel="icon" type="image/png" sizes="96x96" href="./sources/favicon.ico">
 </head>
-<button onclick="window.scrollTo({top:0, behavior:'smooth'})" id="btn-top" title="Volver al inicio">
-    <i class="fa-solid fa-chevron-up"></i>
-</button>
-<!-- Botón volver al inicio -->
-<button onclick="window.scrollTo({top:0, behavior:'smooth'})" id="btn-top" title="Volver al inicio">
-    <i class="fa-solid fa-chevron-up"></i>
-</button>
-<!-- Botón volver al inicio -->
-<button onclick="scrollAlInicio()" id="btn-top" title="Volver al inicio">
-    <i class="fa-solid fa-chevron-up"></i>
-</button>
-<style>
-    #btn-top {
-        position: fixed;
-        bottom: 30px;
-        right: 30px;
-        width: 45px;
-        height: 45px;
-        border-radius: 50%;
-        background-color: #d72b1f;
-        color: white;
-        border: none;
-        font-size: 18px;
-        cursor: pointer;
-        z-index: 999;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        box-shadow: 0 4px 12px rgba(0,0,0,0.25);
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 0.4s ease, background-color 0.2s ease, transform 0.2s ease;
-    }
-    #btn-top.visible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-    #btn-top:hover {
-        background-color: #0039a6;
-        transform: translateY(-3px);
-    }
-
-    /* En móvil: más arriba para evitar la barra del sistema */
-    @media (max-width: 768px) {
-        #btn-top {
-            bottom: 20px;
-            right: 20px;
-            width: 50px;
-            height: 50px;
-            font-size: 20px;
-        }
-    }
-</style>
-
-<script>
-    const btnTop = document.getElementById('btn-top');
-
-    window.addEventListener('scroll', () => {
-        btnTop.classList.toggle('visible', window.scrollY > 300);
-    });
-
-    function scrollAlInicio() {
-        // Método robusto que funciona en todos los móviles
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        document.documentElement.scrollTop = 0;
-        document.body.scrollTop = 0;
-    }
-</script>
 <body>
 
     <!-- ═══════════════ NAVBAR ═══════════════ -->
@@ -93,12 +25,10 @@
                 <a href="./index.html#convicciones" class="a-text">Convicciones personales</a>
                 <a href="./index.html#noticias" class="a-text">Noticias</a>
                 <a href="./index.html#contacto" class="a-text" style="margin-right: 10%;">Contacto</a>
-                <!-- Botón hamburguesa: solo visible en móvil vía CSS -->
                 <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <!-- Menú desplegable móvil -->
             <div class="mobile-menu" id="mobileMenu">
                 <a href="./sobremi.html" onclick="closeMenu()">Sobre mí</a>
                 <a href="./index.html#convicciones" onclick="closeMenu()">Convicciones personales</a>
@@ -111,9 +41,7 @@
     <!-- ═══════════════ HERO ═══════════════ -->
     <section id="inicio">
         <div style="position: relative;">
-            <!-- Imagen desktop (se oculta en móvil) -->
             <img class="hero-img-desktop" src="./sources/image.png" alt="" style="width: 100%; height: 100%; display: block;">
-            <!-- Imagen móvil vertical: nómbrala "image-mobile.png" en ./sources/ (430x470 px recomendado) -->
             <img class="hero-img-mobile" src="./sources/image-mobile.png" alt="" style="width: 100%; display: none;">
             <p class="hero-title" style="position: absolute; top: 53.17%; left: 100px; color: white; font-family: Roboto; font-weight: 600; font-size: 45px;">Al servicio de la ciudadanía</p>
             <p class="hero-subtitle" style="position: absolute; top: 66.06%; left: 100px; color: white; font-family: Roboto; font-weight: 500; font-size: 25px;">Chile lo construimos entre todos</p>
@@ -250,6 +178,52 @@
         </div>
     </footer>
 
+    <!-- ═══════════════ BOTÓN VOLVER ARRIBA ═══════════════ -->
+    <button onclick="scrollAlInicio()" id="btn-top" title="Volver al inicio">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <style>
+        #btn-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background-color: #d72b1f;
+            color: white;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease, background-color 0.2s ease, transform 0.2s ease;
+        }
+        #btn-top.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        #btn-top:hover {
+            background-color: #0039a6;
+            transform: translateY(-3px);
+        }
+        @media (max-width: 768px) {
+            #btn-top {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+    </style>
+
     <script>
         if ('scrollRestoration' in history) {
             history.scrollRestoration = 'manual';
@@ -271,12 +245,52 @@
             hamburger.setAttribute('aria-expanded', false);
         }
 
-        // Cerrar menú al hacer click fuera
         document.addEventListener('click', (e) => {
             if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
                 closeMenu();
             }
         });
+
+        // ── Botón volver arriba ──
+        const btnTop = document.getElementById('btn-top');
+
+        window.addEventListener('scroll', () => {
+            btnTop.classList.toggle('visible', window.scrollY > 300);
+        });
+
+        function scrollAlInicio() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            document.documentElement.scrollTop = 0;
+            document.body.scrollTop = 0;
+        }
+
+        // ── Barra activa en navbar según sección visible ──
+        const secciones = document.querySelectorAll('section[id]');
+        const links = document.querySelectorAll('.bar .a-text');
+
+        function actualizarNavActivo() {
+            const navHeight = document.querySelector('.bar').offsetHeight;
+            let seccionActual = null;
+
+            secciones.forEach(seccion => {
+                const rect = seccion.getBoundingClientRect();
+                // La sección está "activa" cuando su tope cruza el navbar hacia abajo
+                // y su fondo aún no ha subido por encima del navbar
+                if (rect.top <= navHeight + 10 && rect.bottom > navHeight + 10) {
+                    seccionActual = seccion;
+                }
+            });
+
+            links.forEach(link => link.classList.remove('active'));
+            if (seccionActual) {
+                const id = seccionActual.getAttribute('id');
+                const linkActivo = document.querySelector(`.bar a[href*="${id}"]`);
+                if (linkActivo) linkActivo.classList.add('active');
+            }
+        }
+
+        window.addEventListener('scroll', actualizarNavActivo, { passive: true });
+        actualizarNavActivo(); // ejecutar al cargar
     </script>
 
 </body>
