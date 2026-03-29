@@ -18,61 +18,82 @@
     <header>
         <nav>
             <div class="bar">
-                <a href="./index.html"><img src="./sources/Logo (letras blancas).png" alt=""></a>
+                <a href="./index.html"><img src="./sources/Logo (letras blancas).png" alt="Adriano Longhi"></a>
+                <!-- Desktop links -->
                 <a href="" class="a-text">Sobre mí</a>
                 <a href="./index.html#convicciones" class="a-text">Convicciones personales</a>
                 <a href="./index.html#noticias" class="a-text">Noticias</a>
                 <a href="./index.html#contacto" class="a-text" style="margin-right: 10%;">Contacto</a>
+                <!-- Hamburger button (mobile only) -->
+                <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <!-- Mobile dropdown menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="" class="a-text" onclick="closeMenu()">Sobre mí</a>
+                <a href="./index.html#convicciones" class="a-text" onclick="closeMenu()">Convicciones personales</a>
+                <a href="./index.html#noticias" class="a-text" onclick="closeMenu()">Noticias</a>
+                <a href="./index.html#contacto" class="a-text" onclick="closeMenu()">Contacto</a>
             </div>
         </nav>
     </header>
+
+    <!-- HERO -->
     <section id="inicio">
         <div style="position: relative;">
-            <img src="./sources/image.png" alt="" style="width: 100%; height: 100%;">
-            <p style="position: absolute; top: 53.17%; left: 100px; color: white; font-family: Roboto; font-weight: 600; font-size: 45px;">Al servicio de la ciudadanía</p>
-            <p style="position: absolute; top: 66.06%; left: 100px; color: white; font-family: Roboto; font-weight: 500; font-size: 25px;">Chile lo construimos entre todos.</p>
-            <a href=""><button class="button-principal" style="left: 100px; width: 125px; height: 38px;">Sobre mí</button></a>
-            <a href="./index.html#convicciones"><button class="button-principal" style="left: 240px; width: 180px; height: 38px;">Mis convicciones</button></a>
-            <a href="./index.html#contacto"><button class="button-principal" style="left: 436px; width: 125px; height: 38px;">Contacto</button></a>
+            <img src="./sources/image.png" alt="Imagen principal" style="width: 100%; display: block;">
+            <div class="hero-content">
+                <p class="hero-title">Al servicio de la ciudadanía</p>
+                <p class="hero-subtitle">Chile lo construimos entre todos.</p>
+            </div>
+            <div class="hero-buttons">
+                <a href=""><button class="button-principal">Sobre mí</button></a>
+                <a href="./index.html#convicciones"><button class="button-principal">Mis convicciones</button></a>
+                <a href="./index.html#contacto"><button class="button-principal">Contacto</button></a>
+            </div>
         </div>
     </section>
+
+    <!-- CONVICCIONES -->
     <section id="convicciones" style="scroll-margin-top: 90px; align-items: center;">
-        <img src="./sources/bandera.png" alt="" style="display: block; margin: -44px auto -13px auto; width: 80px; z-index: 99; position: relative; ">
-        <div style="background-color: rgb(255, 255, 255); height: 700px;">
+        <img src="./sources/bandera.png" alt="Bandera" style="display: block; margin: -44px auto -13px auto; width: 80px; z-index: 99; position: relative;">
+        <div style="background-color: rgb(255, 255, 255); padding: 20px 0 50px 0;">
             <p style="color: black; font-weight: 500; font-size: 35px; text-align: center;">Mis convicciones personales</p>
             <p style="color: black; font-weight: 400; font-size: 20px; text-align: center; margin-top: -25px;">Los principios que guían mi forma de pensar y actuar</p>
-            <div style="display: flex; justify-content: center; gap: 40px; margin-top: 40px;">
-                <div class="convicciones" id="transparencia" data-delay="50">
+
+            <div class="convicciones-grid">
+                <div class="convicciones" data-delay="50">
                     <p style="color: black; font-weight: 500; font-size: 21px; text-align: center; text-shadow: 3px 3px 5px #00000040;">Transparencia</p>
                     <p style="color: black; font-weight: 300; font-size: 18px; margin-left: 15px; margin-right: 15px;">Creo en que quienes representan a las personas deben rendirle cuentas diariamente e informar de manera clara los actos que realicen.<br><br>La transparencia no es opcional ni comienza con un cargo: es la base de la vida pública y debe ejercerse desde el primer día.</p>
                 </div>
-                <div class="convicciones" id="probidad" data-delay="100">
+                <div class="convicciones" data-delay="100">
                     <p style="color: black; font-weight: 500; font-size: 21px; text-align: center; text-shadow: 3px 3px 5px #00000040;">Probidad</p>
                     <p style="color: black; font-weight: 300; font-size: 18px; margin-left: 15px; margin-right: 15px;">Creo en ejercer la política con integridad, poniendo siempre el interés público por sobre cualquier beneficio personal o particular.<br><br>La probidad no es solo cumplir la ley, es actuar con criterio, honestidad y responsabilidad en cada decisión, incluso cuando nadie está mirando.</p>
                 </div>
-                <div class="convicciones" id="probidad" data-delay="150">
+                <div class="convicciones" data-delay="150">
                     <p style="color: black; font-weight: 500; font-size: 21px; text-align: center; text-shadow: 3px 3px 5px #00000040;">Responsabilidad</p>
                     <p style="color: black; font-weight: 300; font-size: 18px; margin-left: 15px; margin-right: 15px;">Creo en asumir las decisiones y sus consecuencias, sin excusas ni evasivas.<br><br>La responsabilidad implica responder ante las personas por los actos propios y hacerse cargo de sus efectos, incluso cuando estos no son favorables.</p>
                 </div>
-            </div>
-            <div style="display: flex; justify-content: center; gap: 40px; margin-top: 40px;">
-                <div class="convicciones" id="transparencia" data-delay="200">
+                <div class="convicciones" data-delay="200">
                     <p style="color: black; font-weight: 500; font-size: 21px; text-align: center; text-shadow: 3px 3px 5px #00000040;">Justicia</p>
                     <p style="color: black; font-weight: 300; font-size: 18px; margin-left: 15px; margin-right: 15px;">Creo en la necesidad de actuar con equidad y sentido de lo justo.<br><br>La justicia implica tomar decisiones que consideren las distintas realidades, buscando un trato equilibrado y responsable para todas las personas.</p>
                 </div>
-                <div class="convicciones" id="probidad" data-delay="250">
+                <div class="convicciones" data-delay="250">
                     <p style="color: black; font-weight: 500; font-size: 21px; text-align: center; text-shadow: 3px 3px 5px #00000040;">Eficiencia</p>
                     <p style="color: black; font-weight: 300; font-size: 18px; margin-left: 15px; margin-right: 15px;">Creo en el buen uso de los recursos y en la importancia de lograr resultados concretos.<br><br>La eficiencia es fundamental para responder de manera efectiva a las necesidades de la sociedad.</p>
                 </div>
-                <div class="convicciones" id="probidad" data-delay="300">
+                <div class="convicciones" data-delay="300">
                     <p style="color: black; font-weight: 500; font-size: 21px; text-align: center; text-shadow: 3px 3px 5px #00000040;">Participación</p>
                     <p style="color: black; font-weight: 300; font-size: 18px; margin-left: 15px; margin-right: 15px;">Creo en una ciudadanía activa, que no solo sea escuchada, sino considerada.<br><br>La participación fortalece las decisiones públicas y permite construir soluciones más legítimas y representativas.</p>
                 </div>
             </div>
         </div>
+
         <script>
             const elementos = document.querySelectorAll('.convicciones');
-
             const observer = new IntersectionObserver(entries => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
@@ -82,81 +103,87 @@
                         observer.unobserve(entry.target);
                     }
                 });
-            }, {
-                threshold: 0.5
-            });
-
+            }, { threshold: 0.3 });
             elementos.forEach(el => observer.observe(el));
         </script>
     </section>
-    <section id="noticias" style="scroll-margin-top: 80px; align-items: center;">
-        <div style="background-color: #f14539; width: 100%; height: 540px; display: flex; justify-content: center; align-items: center; flex-direction: column; text-align: center;">
-                <p style="font-weight: 500; font-size: 35px; margin-top: -10px; margin-bottom: 18px; color: white;">Noticias</p>
-            <div style="position: relative; padding: 15px; border-radius: 20px; background-color: white; box-shadow: 0 4px 10px rgba(0,0,0,0.2); display: inline-block; width: 900px; height: 400px;">
-        <iframe 
-            src="//lightwidget.com/widgets/6335920e5ed7556f97887bfd3ff6e719.html" 
-            scrolling="no" 
-            allowtransparency="true" 
-            class="lightwidget-widget" 
-            style="width:100%; height:100%; border:0; overflow:hidden;">
-        </iframe>
-    </div>
+
+    <!-- NOTICIAS -->
+    <section id="noticias" style="scroll-margin-top: 80px;">
+        <div style="background-color: #f14539; width: 100%; padding: 40px 0; display: flex; justify-content: center; align-items: center; flex-direction: column; text-align: center; box-sizing: border-box;">
+            <p style="font-weight: 500; font-size: 35px; margin-top: 0; margin-bottom: 18px; color: white;">Noticias</p>
+            <div class="noticias-widget-wrapper">
+                <iframe
+                    src="//lightwidget.com/widgets/6335920e5ed7556f97887bfd3ff6e719.html"
+                    scrolling="no"
+                    allowtransparency="true"
+                    class="lightwidget-widget"
+                    style="width:100%; height:100%; border:0; overflow:hidden;">
+                </iframe>
+            </div>
         </div>
     </section>
+
+    <!-- CONTACTO -->
     <section id="contacto" style="scroll-margin-top: 80px;">
-        <div style="background-color: #1a5cd6; width: 100%; padding: 40px; height: 550px;">
+        <div style="background-color: #1a5cd6; width: 100%; padding: 40px 20px; box-sizing: border-box;">
             <div style="text-align: center; color: white; margin-bottom: 40px;">
-                <p style="font-weight: 500; font-size: 35px; margin-top: -15px;">Contáctame</p>
+                <p style="font-weight: 500; font-size: 35px; margin-top: 0;">Contáctame</p>
                 <p style="font-weight: 400; font-size: 25px; margin-top: -35px;">¡Tú voz cuenta!</p>
             </div>
-            <div style="display: flex; justify-content: center; align-items: center;">
-                <div style="flex: 1; display: flex; justify-content: center;">
-                    <div style="display: flex; flex-direction: column; max-width: 400px; width: 100%; align-items: center; justify-content: center;">
-                        <p style="color: rgb(0, 0, 0); font-weight: 500; font-size: 25px; margin-bottom: 20px; z-index: 2;">Formulario de contacto</p>
+            <div class="contacto-inner">
+                <!-- Formulario -->
+                <div class="contacto-form-col">
+                    <div style="display: flex; flex-direction: column; width: 100%; align-items: center; justify-content: center; position: relative;">
+                        <p style="color: rgb(0,0,0); font-weight: 500; font-size: 25px; margin-bottom: 20px; z-index: 2;">Formulario de contacto</p>
                         <form action="https://api.web3forms.com/submit" method="POST" style="z-index: 2; display: flex; flex-direction: column; gap: 10px; width: 100%;">
                             <input type="hidden" name="access_key" value="9f64bd6e-3db8-42ba-83c1-e97b8b5b4a35">
                             <input type="hidden" name="subject" value="Solicitud de contacto página web política - Adriano Longhi">
                             <input type="hidden" name="redirect" value="./index.html#contacto">
 
-                            <label style="font-family: Roboto; color: rgb(0, 0, 0);">Nombre completo <span style="color: #ff2525; font-weight: bolder;">*</span></label>
+                            <label style="font-family: Roboto; color: rgb(0,0,0);">Nombre completo <span style="color: #ff2525; font-weight: bolder;">*</span></label>
                             <input type="text" name="name" required class="input-contacto" placeholder="Ej: Juan Pérez Martínez">
 
-                            <label style="font-family: Roboto; color: rgb(0, 0, 0);">Teléfono <span style="color: #ff2525; font-weight: bolder;">*</span></label>
+                            <label style="font-family: Roboto; color: rgb(0,0,0);">Teléfono <span style="color: #ff2525; font-weight: bolder;">*</span></label>
                             <input type="text" name="number" required class="input-contacto" placeholder="(56) 9 2345 6789">
 
-                            <label style="font-family: Roboto; color: rgb(0, 0, 0);">Email <span style="color: #ff2525; font-weight: bolder;">*</span></label>
+                            <label style="font-family: Roboto; color: rgb(0,0,0);">Email <span style="color: #ff2525; font-weight: bolder;">*</span></label>
                             <input type="email" name="email" required class="input-contacto" placeholder="tu.email@ejemplo.com">
 
-                            <label style="font-family: Roboto; color: rgb(0, 0, 0);">Mensaje <span style="color: #ff2525; font-weight: bolder;">*</span></label>
+                            <label style="font-family: Roboto; color: rgb(0,0,0);">Mensaje <span style="color: #ff2525; font-weight: bolder;">*</span></label>
                             <textarea name="message" required class="input-contacto" placeholder="Ej: Presentar una propuesta o consultar un asunto" style="resize: none; overflow-y: hidden;"></textarea>
 
                             <button type="submit" class="button-contact">Enviar</button>
                         </form>
-                        <div style="background-color: rgba(255, 255, 255, 0.8); width: 450px; height: 450px; position: absolute; z-index: 1; margin-top: 27px; border-radius: 15px;"></div>
+                        <div style="background-color: rgba(255,255,255,0.8); width: 100%; height: 100%; position: absolute; z-index: 1; border-radius: 15px;"></div>
                     </div>
                 </div>
-                <div style="flex: 1; display: flex; flex-direction: column; align-items: center; margin-left: -300px;">
-                        <p style="color: white; font-weight: 400; font-size: 25px; margin-bottom: 15px;">Redes sociales</p>
-                        <div style="display: flex; flex-direction: column; gap: 15px; align-items: center; margin-top: 10px;">
-                            <a href="https://www.instagram.com/adrianolonghil" target="_blank" class="a-text-b"><i class="fa-brands fa-instagram"></i> @adrianolonghil</a>
-                            <a href="https://www.x.com/adrianolonghil" target="_blank" class="a-text-b"><i class="fa-brands fa-x-twitter"></i> @adrianolonghil</a>
-                        </div>
-                        <p style="color: white; font-weight: 400; font-size: 25px; margin-bottom: 15px; text-align: center; margin-top: 70px;">Medios adicionales<br>de contacto</p>
-                        <div style="display: flex; flex-direction: column; gap: 15px; align-items: center; margin-top: 10px;">
-                            <a href="https://www.instagram.com/adrianolonghil" target="_blank" class="a-text-b"><i class="fa-solid fa-envelope"></i> adriano@longhi.cl</a>
-                            <a href="https://www.x.com/adrianolonghil" target="_blank" class="a-text-b"><i class="fa-brands fa-whatsapp"></i> +56 9 5660 8056</a>
-                        </div>
+
+                <!-- Redes / Contacto adicional -->
+                <div class="contacto-social-col">
+                    <p style="color: white; font-weight: 400; font-size: 25px; margin-bottom: 15px;">Redes sociales</p>
+                    <div style="display: flex; flex-direction: column; gap: 15px; align-items: center;">
+                        <a href="https://www.instagram.com/adrianolonghil" target="_blank" class="a-text-b"><i class="fa-brands fa-instagram"></i> @adrianolonghil</a>
+                        <a href="https://www.x.com/adrianolonghil" target="_blank" class="a-text-b"><i class="fa-brands fa-x-twitter"></i> @adrianolonghil</a>
+                    </div>
+                    <p style="color: white; font-weight: 400; font-size: 25px; margin-bottom: 15px; text-align: center; margin-top: 40px;">Medios adicionales<br>de contacto</p>
+                    <div style="display: flex; flex-direction: column; gap: 15px; align-items: center;">
+                        <a href="mailto:adriano@longhi.cl" class="a-text-b"><i class="fa-solid fa-envelope"></i> adriano@longhi.cl</a>
+                        <a href="https://wa.me/56956608056" target="_blank" class="a-text-b"><i class="fa-brands fa-whatsapp"></i> +56 9 5660 8056</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- FOOTER -->
     <footer>
-        <div style="width: 100%; background-color: #f5f5f5; height: 230px;">
+        <div style="width: 100%; background-color: #f5f5f5;">
             <div class="footer">
                 <div class="logo-wrapper">
-                    <img src="./sources/Logo (letras negras).png" alt="" style="height: 100px;">
+                    <img src="./sources/Logo (letras negras).png" alt="Logo">
                 </div>
-                <div style="width: 220px;">
+                <div>
                     <p style="color: black; font-weight: 500; font-size: 30px;">Contacto</p>
                     <a href="./index.html#contacto" class="a-text" style="color: black;">Formulario de contacto</a>
                     <a href="mailto:adriano@longhi.cl" class="a-text" style="color: black; margin-top: 15px;"><i class="fa-solid fa-envelope"></i> adriano@longhi.cl</a>
@@ -170,10 +197,35 @@
             </div>
         </div>
     </footer>
+
+    <!-- SCRIPTS -->
     <script>
         if ('scrollRestoration' in history) {
             history.scrollRestoration = 'manual';
         }
+
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        hamburger.addEventListener('click', () => {
+            const isOpen = hamburger.classList.toggle('open');
+            mobileMenu.classList.toggle('open', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        function closeMenu() {
+            hamburger.classList.remove('open');
+            mobileMenu.classList.remove('open');
+            hamburger.setAttribute('aria-expanded', false);
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+                closeMenu();
+            }
+        });
     </script>
 </body>
 </html>
