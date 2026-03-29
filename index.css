@@ -18,6 +18,9 @@
     background-color: #0039a6;
     transition: background-color 0.3s ease;
 }
+.contacto-form-wrapper {
+    position: relative;
+}
 html {
     scroll-behavior: smooth;
 }
@@ -121,44 +124,34 @@ body {
 
 /* ── Tablet (≤1024px): ajuste suave ── */
 @media (max-width: 1024px) {
-    /* Convicciones: permite wrap para que no se salgan */
     #convicciones .flex-row {
         flex-wrap: wrap !important;
     }
     .convicciones {
         width: 280px;
     }
-    /* Noticias: widget más angosto */
     .noticias-box {
         width: 90% !important;
+        box-sizing: border-box !important;
     }
 }
 
-/* ── Mobile (≤600px) ── */
-@media (max-width: 600px) {
+/* ── Mobile (≤768px) ── */
+@media (max-width: 768px) {
 
     /* Bloqueo global de overflow horizontal */
     html, body {
         overflow-x: hidden !important;
-        max-width: 100% !important;
-    }
-
-    /* Todos los elementos directos no pueden salirse */
-    * {
-        max-width: 100% !important;
-        box-sizing: border-box !important;
     }
 
     /* --- HERO --- */
-
-    /* Contenedor hero: altura fija ~50% de la pantalla */
     #inicio > div {
         height: 50vh !important;
         overflow: hidden !important;
         width: 100% !important;
+        box-sizing: border-box !important;
     }
 
-    /* Cambiar imagen: desktop → móvil (vertical) */
     .hero-img-desktop { display: none !important; }
     .hero-img-mobile  {
         display: block !important;
@@ -168,114 +161,118 @@ body {
         object-position: center top !important;
     }
 
-    /* Título */
     .hero-title {
         font-size: 21px !important;
         left: 16px !important;
         right: 16px !important;
-        top: 38% !important;
+        top: 44% !important;
         line-height: 1.2 !important;
     }
-    /* Subtítulo */
     .hero-subtitle {
-        font-size: 13px !important;
+        font-size: 17px !important;
         left: 16px !important;
-        top: 46% !important;
+        top: 51% !important;
     }
-    /* Botones: apilados verticalmente */
     .hero-btn-sobre,
     .hero-btn-conv,
     .hero-btn-cont {
         position: absolute !important;
         left: 16px !important;
         width: 150px !important;
-        max-width: 150px !important;
         height: 32px !important;
         font-size: 13px !important;
         text-align: center !important;
+        box-sizing: border-box !important;
     }
-    .hero-btn-sobre { top: 56% !important; }
-    .hero-btn-conv  { top: 68% !important; }
-    .hero-btn-cont  { top: 80% !important; }
+    .hero-btn-sobre { top: 64% !important; }
+    .hero-btn-conv  { top: 74% !important; }
+    .hero-btn-cont  { top: 84% !important; }
 
     /* --- CONVICCIONES --- */
     #convicciones > div {
         height: auto !important;
-        padding-bottom: 40px;
+        padding-bottom: 40px !important;
         overflow: hidden !important;
     }
-    /* Las dos filas flex se apilan */
     #convicciones .flex-row {
         flex-direction: column !important;
         align-items: center !important;
         gap: 20px !important;
         width: 100% !important;
+        box-sizing: border-box !important;
     }
     .convicciones {
         width: 88vw !important;
-        max-width: 88vw !important;
         height: auto !important;
-        /* Resetear la animación de entrada que causa overflow */
-        transform: translateX(0) scale(1) !important;
+        /* Desactivar animación de entrada que genera overflow */
+        transform: none !important;
+        opacity: 1 !important;
+        transition: none !important;
     }
-    /* Cuando aún no es visible, ocultarlo sin desplazarlo */
-    .convicciones:not(.visible) {
-        opacity: 0 !important;
+    .convicciones:hover {
         transform: none !important;
     }
 
     /* --- NOTICIAS --- */
     #noticias > div {
         height: auto !important;
-        padding: 30px 0 40px !important;
+        padding: 30px 16px 40px !important;
+        box-sizing: border-box !important;
         overflow: hidden !important;
-        width: 100% !important;
     }
     .noticias-box {
-        width: 92% !important;
-        max-width: 92% !important;
+        width: 100% !important;
         height: 320px !important;
+        box-sizing: border-box !important;
     }
 
     /* --- CONTACTO --- */
     #contacto > div {
         height: auto !important;
         padding: 30px 16px !important;
+        box-sizing: border-box !important;
         overflow: hidden !important;
-        width: 100% !important;
     }
-    /* El flex row (form + redes) pasa a columna */
     .contacto-row {
         flex-direction: column !important;
         align-items: center !important;
         gap: 30px !important;
         width: 100% !important;
+        box-sizing: border-box !important;
     }
-    /* Columna derecha: quitar margin-left negativo */
     .contacto-social {
         margin-left: 0 !important;
         width: 100% !important;
+        box-sizing: border-box !important;
     }
-    /* Fondo blanco semitransparente del form: ancho auto */
     .contacto-bg {
-        display: none !important;
+        display: block !important;
+        position: absolute !important;
+        width: 320px !important;
+        height: 450px !important;
+        top: 0 !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        margin: 0 !important;
     }
 
     /* --- FOOTER --- */
     footer > div {
         height: auto !important;
-        padding: 24px 0 !important;
-        overflow: hidden !important;
+        padding: 24px 16px !important;
+        box-sizing: border-box !important;
     }
     .footer {
         flex-direction: column !important;
         align-items: center !important;
         gap: 24px !important;
         text-align: center !important;
+        box-sizing: border-box !important;
     }
     .logo-wrapper {
         margin-right: 0 !important;
         margin-left: 0 !important;
         justify-content: center !important;
+        height: auto !important;
     }
 }
