@@ -146,7 +146,7 @@ body {
 
     /* --- HERO --- */
     #inicio > div {
-        height: 50vh !important;
+        height: 61vh !important;
         overflow: hidden !important;
         width: 100% !important;
         box-sizing: border-box !important;
@@ -156,7 +156,7 @@ body {
     .hero-img-mobile  {
         display: block !important;
         width: 100% !important;
-        height: 57vh !important;
+        height: 60.4vh !important;
         object-fit: cover !important;
         object-position: center top !important;
     }
@@ -165,13 +165,13 @@ body {
         font-size: 21px !important;
         left: 16px !important;
         right: 16px !important;
-        top: 44% !important;
+        top: 42% !important;
         line-height: 1.2 !important;
     }
     .hero-subtitle {
         font-size: 17px !important;
         left: 16px !important;
-        top: 51% !important;
+        top: 49% !important;
     }
     .hero-btn-sobre,
     .hero-btn-conv,
@@ -185,8 +185,8 @@ body {
         box-sizing: border-box !important;
     }
     .hero-btn-sobre { top: 64% !important; }
-    .hero-btn-conv  { top: 76% !important; }
-    .hero-btn-cont  { top: 88% !important; }
+    .hero-btn-conv  { top: 74% !important; }
+    .hero-btn-cont  { top: 84% !important; }
 
     /* --- CONVICCIONES --- */
     #convicciones > div {
